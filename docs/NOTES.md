@@ -13,6 +13,7 @@
 - Sam: Thinking about a --repeat flag.
 - Sam: We could print the greeting in colour.
 - Sam: Should we support regional variants like fr-CA?
+- Sam: Someone should write a CONTRIBUTING guide.
 
 ## Your notes
 
