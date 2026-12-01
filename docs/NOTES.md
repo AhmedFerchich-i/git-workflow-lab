@@ -15,6 +15,7 @@
 - Sam: Should we support regional variants like fr-CA?
 - Sam: Someone should write a CONTRIBUTING guide.
 - Sam: Someone should write a CONTRIBUTING guide.
+- Sam: Updated the usage examples.
 
 ## Your notes
 
