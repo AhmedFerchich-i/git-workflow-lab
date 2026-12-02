@@ -22,6 +22,7 @@ GREETINGS = {
     "sw": "Habari",
     "cs": "Ahoj",
     "tr": "Merhaba",
+    "pl": "Czesc",
 }
 
 

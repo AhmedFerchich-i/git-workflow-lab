@@ -30,6 +30,7 @@ A tiny multilingual greeter. Its real purpose is practising Git with a teammate 
 - sw: Habari
 - cs: Ahoj
 - tr: Merhaba
+- pl: Czesc
 
 ## Rules of this repository
 
