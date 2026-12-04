@@ -16,6 +16,7 @@
 - Sam: Someone should write a CONTRIBUTING guide.
 - Sam: Someone should write a CONTRIBUTING guide.
 - Sam: Updated the usage examples.
+- Sam: Tidied the README wording.
 
 ## Your notes
 
