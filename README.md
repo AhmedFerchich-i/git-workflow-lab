@@ -31,6 +31,7 @@ A tiny multilingual greeter. Its real purpose is practising Git with a teammate 
 - cs: Ahoj
 - tr: Merhaba
 - pl: Czesc
+- haw: Aloha
 
 ## Rules of this repository
 
