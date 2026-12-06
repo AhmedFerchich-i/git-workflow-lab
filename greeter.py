@@ -1,7 +1,7 @@
 """A small command-line greeter that knows a few languages."""
 import sys
 
-__version__ = "1.0.7"
+__version__ = "1.0.8"
 
 GREETINGS = {
     "en": "Hello",
