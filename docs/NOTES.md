@@ -18,6 +18,7 @@
 - Sam: Updated the usage examples.
 - Sam: Tidied the README wording.
 - Sam: Checked the tests on a fresh clone.
+- Sam: Thinking about a --repeat flag.
 
 ## Your notes
 
