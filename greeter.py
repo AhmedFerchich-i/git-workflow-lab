@@ -1,4 +1,4 @@
-"""A small command-line greeter that knows a few languages."""
+"""Greet people in several languages. Built for Git practice."""
 import sys
 
 __version__ = "1.0.8"
