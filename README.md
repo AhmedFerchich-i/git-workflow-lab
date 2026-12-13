@@ -33,6 +33,7 @@ A tiny multilingual greeter. Its real purpose is practising Git with a teammate 
 - pl: Czesc
 - haw: Aloha
 - sv: Hej
+- ar: Marhaba
 
 ## Rules of this repository
 
