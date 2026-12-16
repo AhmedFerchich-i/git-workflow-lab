@@ -20,6 +20,7 @@
 - Sam: Checked the tests on a fresh clone.
 - Sam: Thinking about a --repeat flag.
 - Sam: Thinking about a --repeat flag.
+- Sam: Updated the usage examples.
 
 ## Your notes
 
