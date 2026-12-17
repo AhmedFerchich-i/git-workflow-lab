@@ -22,6 +22,7 @@
 - Sam: Thinking about a --repeat flag.
 - Sam: Updated the usage examples.
 - Sam: Added a note about the release process.
+- Sam: Thinking about a --repeat flag.
 
 ## Your notes
 
