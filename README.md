@@ -34,6 +34,7 @@ A tiny multilingual greeter. Its real purpose is practising Git with a teammate 
 - haw: Aloha
 - sv: Hej
 - ar: Marhaba
+- zu: Sawubona
 
 ## Rules of this repository
 

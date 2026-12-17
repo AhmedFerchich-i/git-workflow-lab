@@ -26,6 +26,7 @@ GREETINGS = {
     "haw": "Aloha",
     "sv": "Hej",
     "ar": "Marhaba",
+    "zu": "Sawubona",
 }
 
 
