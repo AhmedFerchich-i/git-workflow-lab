@@ -68,3 +68,4 @@ A tiny multilingual greeter. Its real purpose is practising Git with a teammate 
 - 2026-12-07: Added a note about the release process.
 - 2026-12-12: Reviewed open pull requests.
 - 2026-12-17: Added a note about the release process.
+- 2026-12-19: Thinking about a --repeat flag.
