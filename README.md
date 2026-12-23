@@ -72,3 +72,4 @@ A tiny multilingual greeter. Its real purpose is practising Git with a teammate 
 - 2026-12-20: Reviewed open pull requests.
 - 2026-12-20: Someone should write a CONTRIBUTING guide.
 - 2026-12-22: Checked the tests on a fresh clone.
+- 2026-12-23: Updated the usage examples.
