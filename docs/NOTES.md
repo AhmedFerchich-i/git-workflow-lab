@@ -26,6 +26,7 @@
 - Sam: We could print the greeting in colour.
 - Sam: Added a note about the release process.
 - Sam: Reviewed open pull requests.
+- Sam: Added a note about the release process.
 
 ## Your notes
 
