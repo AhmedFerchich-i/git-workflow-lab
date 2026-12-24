@@ -75,3 +75,4 @@ A tiny multilingual greeter. Its real purpose is practising Git with a teammate 
 - 2026-12-23: Updated the usage examples.
 - 2026-12-23: Thinking about a --repeat flag.
 - 2026-12-24: Reviewed open pull requests.
+- 2026-12-24: Should we support regional variants like fr-CA?
