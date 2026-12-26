@@ -1,7 +1,7 @@
 """Greet people in several languages. Built for Git practice."""
 import sys
 
-__version__ = "1.0.12"
+__version__ = "1.0.13"
 
 GREETINGS = {
     "en": "Hello",
