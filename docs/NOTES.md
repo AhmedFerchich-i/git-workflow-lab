@@ -27,6 +27,7 @@
 - Sam: Added a note about the release process.
 - Sam: Reviewed open pull requests.
 - Sam: Added a note about the release process.
+- Sam: Remember: fetch before you start work.
 
 ## Your notes
 
