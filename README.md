@@ -83,3 +83,4 @@ A tiny multilingual greeter. Its real purpose is practising Git with a teammate 
 - 2026-12-28: We could print the greeting in colour.
 - 2026-12-29: Checked the tests on a fresh clone.
 - 2026-12-29: Reviewed open pull requests.
+- 2026-12-29: Someone should write a CONTRIBUTING guide.
