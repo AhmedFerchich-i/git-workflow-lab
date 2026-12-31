@@ -86,3 +86,4 @@ A tiny multilingual greeter. Its real purpose is practising Git with a teammate 
 - 2026-12-29: Someone should write a CONTRIBUTING guide.
 - 2026-12-30: Tidied the README wording.
 - 2026-12-30: Thinking about a --repeat flag.
+- 2026-12-31: Tidied the README wording.
