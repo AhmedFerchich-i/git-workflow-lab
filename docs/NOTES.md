@@ -28,6 +28,7 @@
 - Sam: Reviewed open pull requests.
 - Sam: Added a note about the release process.
 - Sam: Remember: fetch before you start work.
+- Sam: Reviewed open pull requests.
 
 ## Your notes
 
